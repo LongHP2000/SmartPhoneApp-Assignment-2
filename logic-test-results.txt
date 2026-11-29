@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: Hour 0: Night
+ok 1 - Hour 0: Night
+  ---
+  duration_ms: 3.041883
+  type: 'test'
+  ...
+# Subtest: Hour 5: Night
+ok 2 - Hour 5: Night
+  ---
+  duration_ms: 2.497839
+  type: 'test'
+  ...
+# Subtest: Hour 6: Morning
+ok 3 - Hour 6: Morning
+  ---
+  duration_ms: 0.243924
+  type: 'test'
+  ...
+# Subtest: Hour 11: Morning
+ok 4 - Hour 11: Morning
+  ---
+  duration_ms: 0.587908
+  type: 'test'
+  ...
+# Subtest: Hour 12: Afternoon
+ok 5 - Hour 12: Afternoon
+  ---
+  duration_ms: 0.713525
+  type: 'test'
+  ...
+# Subtest: Hour 16: Afternoon
+ok 6 - Hour 16: Afternoon
+  ---
+  duration_ms: 0.124451
+  type: 'test'
+  ...
+# Subtest: Hour 17: Evening
+ok 7 - Hour 17: Evening
+  ---
+  duration_ms: 0.927921
+  type: 'test'
+  ...
+# Subtest: Hour 19: Evening
+ok 8 - Hour 19: Evening
+  ---
+  duration_ms: 0.748492
+  type: 'test'
+  ...
+# Subtest: Hour 20: Night
+ok 9 - Hour 20: Night
+  ---
+  duration_ms: 0.836817
+  type: 'test'
+  ...
+# Subtest: Hour 23: Night
+ok 10 - Hour 23: Night
+  ---
+  duration_ms: 1.017453
+  type: 'test'
+  ...
+# Subtest: Month 1: Winter
+ok 11 - Month 1: Winter
+  ---
+  duration_ms: 0.712267
+  type: 'test'
+  ...
+# Subtest: Month 2: Winter
+ok 12 - Month 2: Winter
+  ---
+  duration_ms: 0.198104
+  type: 'test'
+  ...
+# Subtest: Month 3: Spring
+ok 13 - Month 3: Spring
+  ---
+  duration_ms: 1.12924
+  type: 'test'
+  ...
+# Subtest: Month 4: Spring
+ok 14 - Month 4: Spring
+  ---
+  duration_ms: 0.120954
+  type: 'test'
+  ...
+# Subtest: Month 5: Spring
+ok 15 - Month 5: Spring
+  ---
+  duration_ms: 0.119319
+  type: 'test'
+  ...
+# Subtest: Month 6: Summer
+ok 16 - Month 6: Summer
+  ---
+  duration_ms: 0.081715
+  type: 'test'
+  ...
+# Subtest: Month 7: Summer
+ok 17 - Month 7: Summer
+  ---
+  duration_ms: 0.092376
+  type: 'test'
+  ...
+# Subtest: Month 8: Summer
+ok 18 - Month 8: Summer
+  ---
+  duration_ms: 0.066242
+  type: 'test'
+  ...
+# Subtest: Month 9: Autumn
+ok 19 - Month 9: Autumn
+  ---
+  duration_ms: 0.07893
+  type: 'test'
+  ...
+# Subtest: Month 10: Autumn
+ok 20 - Month 10: Autumn
+  ---
+  duration_ms: 0.391932
+  type: 'test'
+  ...
+# Subtest: Month 11: Autumn
+ok 21 - Month 11: Autumn
+  ---
+  duration_ms: 0.157296
+  type: 'test'
+  ...
+# Subtest: Month 12: Winter
+ok 22 - Month 12: Winter
+  ---
+  duration_ms: 0.090613
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 203.748607
